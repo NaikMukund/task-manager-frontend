@@ -1,0 +1,116 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page background */
+body {
+  background: #f4f6f8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  justify-content: center;
+}
+
+/* Main container */
+.task-container {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.task-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs & select */
+.task-container input,
+.task-container select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.task-container input:focus,
+.task-container select:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+/* Button */
+.task-container button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.task-container button:hover {
+  background: #4338ca;
+}
+
+.task-container button:active {
+  transform: scale(0.98);
+}
+
+/* Task list */
+.task-container ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+/* Task item */
+.task-container li {
+  padding: 12px 14px;
+  margin-bottom: 10px;
+  background: #f9fafb;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  border-left: 5px solid #4f46e5;
+}
+
+/* Title */
+.task-container li strong {
+  color: #111827;
+}
+
+/* Priority colors */
+.task-container li.low {
+  border-left-color: #10b981;
+}
+
+.task-container li.medium {
+  border-left-color: #f59e0b;
+}
+
+.task-container li.high {
+  border-left-color: #ef4444;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .task-container {
+    margin: 30px 15px;
+    padding: 20px;
+  }
+}
